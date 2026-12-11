@@ -1,9 +1,6 @@
 # yaml-language-server: $schema=./input.schema.json
 description: |
-  ACCESS-OM3 iceberg melt (rofi) patterns for the global 100km, 25km and 8km configurations,
-  keeping 50% of the Greenland iceberg flux at the coast (gl_coastal_fraction = 0.5).
-  Generated with https://github.com/ACCESS-NRI/om3-scripts/blob/d6c16f85e8f60961460072afe483ac03f5ae586f/rof_pattern_generation/generate_rofi_pattern.py
-  See https://github.com/ACCESS-NRI/access-om3-configs/issues/1197
+  Copy of ancillaries for AM3 from the release space to pre-release for reorganisation and clean-up.
 target: Gadi
 type: Prerelease
 cold-storage: true
@@ -12,6 +9,4 @@ inputs:
   # Note that the source is an absolute path accessible to the service user
   # Note that the target is a relative path to the given targets inputs directory,
   # eg. Gadi Prerelease is /g/data/vk83/prerelease/configurations/inputs
-  /g/data/tm70/as2285/making_inputs/model-config-inputs-staging/cmeps_rofi_pattern_100km/2026.12.09/access-om3-100km-rofi-climatology.*: access-om3/cmeps/rofi_pattern/global.100km/2026.12.10/
-  /g/data/tm70/as2285/making_inputs/model-config-inputs-staging/cmeps_rofi_pattern_25km/2026.12.09/access-om3-25km-rofi-climatology.*: access-om3/cmeps/rofi_pattern/global.25km/2026.12.10/
-  /g/data/tm70/as2285/making_inputs/model-config-inputs-staging/cmeps_rofi_pattern_8km/2026.12.09/access-om3-8km-rofi-climatology.*: access-om3/cmeps/rofi_pattern/global.8km/2026.12.10/
+  /g/data/vk83/configurations/inputs/access-am3/*: access-am3/reorg/
