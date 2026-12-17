@@ -1,6 +1,15 @@
 # yaml-language-server: $schema=./input.schema.json
 description: |
-  Copy of ancillaries for AM3 from the release space to pre-release for reorganisation and clean-up.
+  Copy regenerated ACCESS-OM3 tidal inputs to prerelease for the 100km, 25km, 8km,
+  panan 4km and panan-isf 4km configurations.
+  bottom_roughness.nc (all five grids) is regenerated with
+  https://github.com/ACCESS-NRI/om3-scripts/commit/38a807b73fe92f08b0d41a08ff4bb6d91da1f2fc
+  (om3-scripts #187, #189, #193, #194, #195, #196).
+  tideamp.nc is regenerated only for 100km and panan 4km, whose current files predate the
+  coastal interpolation fix https://github.com/ACCESS-NRI/om3-scripts/commit/f97a5c0033;
+  the other grids' tideamp.nc would be identical and are not copied.
+  Each file uses the ocean_hgrid.nc and topog.nc its dev- configurations use now.
+  Original file location is /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217
 target: Gadi
 type: Prerelease
 cold-storage: true
@@ -9,4 +18,17 @@ inputs:
   # Note that the source is an absolute path accessible to the service user
   # Note that the target is a relative path to the given targets inputs directory,
   # eg. Gadi Prerelease is /g/data/vk83/prerelease/configurations/inputs
-  /g/data/vk83/configurations/inputs/access-am3/*: access-am3/reorg/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.100km/tideamp.nc: access-om3/mom/tidal_external_files/global.100km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.100km/tideamp.README.md: access-om3/mom/tidal_external_files/global.100km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.100km/bottom_roughness.nc: access-om3/mom/tidal_external_files/global.100km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.100km/bottom_roughness.README.md: access-om3/mom/tidal_external_files/global.100km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.25km/bottom_roughness.nc: access-om3/mom/tidal_external_files/global.25km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.25km/bottom_roughness.README.md: access-om3/mom/tidal_external_files/global.25km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.8km/bottom_roughness.nc: access-om3/mom/tidal_external_files/global.8km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/global.8km/bottom_roughness.README.md: access-om3/mom/tidal_external_files/global.8km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/panan.4km/tideamp.nc: access-om3/panan.4km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/panan.4km/tideamp.README.md: access-om3/panan.4km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/panan.4km/bottom_roughness.nc: access-om3/panan.4km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/panan.4km/bottom_roughness.README.md: access-om3/panan.4km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/panan-isf.4km/bottom_roughness.nc: access-om3/panan-isf.4km/2026.12.18/
+  /g/data/tm70/ml0072/config_workflow/tidal_inputs_20261217/panan-isf.4km/bottom_roughness.README.md: access-om3/panan-isf.4km/2026.12.18/
