@@ -1,0 +1,18 @@
+format: yamanifest
+version: 1.0
+---
+qrclim.aerosols.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/aerosols/qrclim.aerosols.nc
+  hashes:
+    binhash: 940284adf9b60f7232ea8f655d9957f6
+    md5: f7f3a04b7427ee609977543884e663cc
+qrclim.sulpdms:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/aerosols/qrclim.sulpdms
+  hashes:
+    binhash: c44588baae03b643583c643699f933a3
+    md5: 781aea6f4fd4d18d643fbc3152a4522a
+qrclim.sulpdms.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/aerosols/qrclim.sulpdms.nc
+  hashes:
+    binhash: 0cdece9a1478787a61eace6f73127401
+    md5: 976d6be43fed3c57140c7813aa677848

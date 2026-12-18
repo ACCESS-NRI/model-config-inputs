@@ -1,0 +1,13 @@
+format: yamanifest
+version: 1.0
+---
+qrclim.ozone:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ozone/qrclim.ozone
+  hashes:
+    binhash: 2675138b43286f9e76f535a758d630d0
+    md5: 889e39ccad34c1fd84362fffae072683
+qrclim.ozone.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ozone/qrclim.ozone.nc
+  hashes:
+    binhash: 14a508f031cfd2fa1fa5fb76916dd212
+    md5: 8f33a7e0f438c00905223a028915740f

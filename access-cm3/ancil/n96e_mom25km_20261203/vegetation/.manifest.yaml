@@ -1,0 +1,43 @@
+format: yamanifest
+version: 1.0
+---
+qrparm.veg.frac:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.frac
+  hashes:
+    binhash: 9a0dc4905548119c23e3b670a8362e8a
+    md5: 2f38140ccdc42c34194fe079a3bd2372
+qrparm.veg.frac.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.frac.nc
+  hashes:
+    binhash: e7f2136c5c739a9d3815059362704d9c
+    md5: 3be0f26ee926aa6a66db757784887dda
+qrparm.veg.frac_cci:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.frac_cci
+  hashes:
+    binhash: df0814c2949d483156f829ebbda754d4
+    md5: 0ae0c2c42f574a29e97110c63e847f44
+qrparm.veg.frac_cci.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.frac_cci.nc
+  hashes:
+    binhash: eb0186659786c7cca43ea38cd1b82f86
+    md5: a4e0b2721bb09abd4f0c69e7305add8d
+qrparm.veg.frac_split_grass:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.frac_split_grass
+  hashes:
+    binhash: 950a20d2b437249f5f162d824234a931
+    md5: e2e9ed97668e8badc3f88e8feced6618
+qrparm.veg.frac_split_grass.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.frac_split_grass.nc
+  hashes:
+    binhash: a701b83ef0bf5b6ba51005256810c5fc
+    md5: 173d1c7b71c294149fc7a6e343c2fadb
+qrparm.veg.func:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.func
+  hashes:
+    binhash: fc982f9f4a949d202be5b088f8195ed1
+    md5: 1cdb1feec325d2296e4cf9e4e4385b83
+qrparm.veg.func.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/vegetation/qrparm.veg.func.nc
+  hashes:
+    binhash: 3a1e17fcec3f03f90dcbcc16ada1f036
+    md5: 8c943836b4a9515fe8974496eb6d6ebc

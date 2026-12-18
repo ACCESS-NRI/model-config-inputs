@@ -1,0 +1,13 @@
+format: yamanifest
+version: 1.0
+---
+access-cm3-rofi-climatology.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/coupled/access-cm3-rofi-climatology.nc
+  hashes:
+    binhash: c730667bc6bcbbe6323defff01e28be0
+    md5: 59e76c57d5afaff52b2ecc102ca0d626
+iceberg_spread_weights.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/coupled/iceberg_spread_weights.nc
+  hashes:
+    binhash: 8f9ce1efd45fcfa782e57746125aabc1
+    md5: 70135de5a386dc0152daca815167ac0e

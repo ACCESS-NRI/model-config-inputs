@@ -1,0 +1,88 @@
+format: yamanifest
+version: 1.0
+---
+ESACCI-LCCS-and-Water-Bodies.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/ESACCI-LCCS-and-Water-Bodies.nc
+  hashes:
+    binhash: 88804be43df58c6cdf6ca820282e0049
+    md5: 1f417aae7c6f265555eceb3e795e0b82
+canopy_heights.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/canopy_heights.nc
+  hashes:
+    binhash: e9b5d732555f4e9626c871a59e5f18ef
+    md5: 6ef75c3c083c107ef3dcbf3576fe1c5d
+fekete_storage_data.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/fekete_storage_data.nc
+  hashes:
+    binhash: 629ce055a64135caaea36e4546ad1efb
+    md5: 74a188156ad82de803fffc23966a0d1e
+lai:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/lai
+  hashes:
+    binhash: 480c320bc85ae98850a0777eb23d6b05
+    md5: 2735d8fd0222d7210bc1d064d2164997
+lai.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/lai.nc
+  hashes:
+    binhash: ca1d8ea053c47a80753f337e068d3655
+    md5: 4de731364ccae1372c142221d545233d
+orog_formdrag_preproc.ash.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/orog_formdrag_preproc.ash.nc
+  hashes:
+    binhash: 9b150862403429b4e05adbfaafa0aead
+    md5: 72f9c9eb1f8b4803a3b1ee43f3b72711
+qrclim.pre_aerosols.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/qrclim.pre_aerosols.nc
+  hashes:
+    binhash: 24ce337f9005906f6d9ea041ea7e1538
+    md5: 09f620c442c41cf14342fd1b00f541ea
+qrparm.orog_filtered_preproc.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/qrparm.orog_filtered_preproc.nc
+  hashes:
+    binhash: 85ee4cd8efc6c0fd727efaebd0be4017
+    md5: 75723fb1363ae7e9b9273daf9faefe7a
+qrparm.orog_mean_tmp:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/qrparm.orog_mean_tmp
+  hashes:
+    binhash: 7cd6863ef2bb7b20fd84cf298bf4681e
+    md5: e0275fb4abdbd4f918f8c778d9880dbd
+qrparm.orog_mean_tmp.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/qrparm.orog_mean_tmp.nc
+  hashes:
+    binhash: cea60dedabb2651d16cf767803b0d2b2
+    md5: 334e6baf09b07052220eff9582e634ad
+qrparm.orog_unfiltered_preproc.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/qrparm.orog_unfiltered_preproc.nc
+  hashes:
+    binhash: f5c1d3f3f541dde6380dd8b7d69b5e47
+    md5: 21f1457128bc52a44a829151bbf85172
+qrparm.veg.frac_with_ice:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/qrparm.veg.frac_with_ice
+  hashes:
+    binhash: dcbfda03000ee3978b48bea6c8830ba7
+    md5: 1d738f6a233a624389bf689049c6e15c
+qrparm.veg.frac_with_ice.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/qrparm.veg.frac_with_ice.nc
+  hashes:
+    binhash: aaae6c81f9a06d0a913b477e3377f636
+    md5: 3b4e2023c53878152761f3a11d3e03bb
+soil_albedo:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/soil_albedo
+  hashes:
+    binhash: 787ad525084a9c54969e90856c39c935
+    md5: 8bf2cc6182a37cc3e0b50154e3c2336d
+soil_albedo.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/soil_albedo.nc
+  hashes:
+    binhash: 3bda692f91eb1b26471498b66708b63d
+    md5: d6fbd47368461b020d47dd14b928ab4a
+soil_hydrology.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/soil_hydrology.nc
+  hashes:
+    binhash: feecec6cac623ac4f718d55a0e38582c
+    md5: 42960751535d19015cd460b99e6e587d
+trip_routing_data.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/preproc/trip_routing_data.nc
+  hashes:
+    binhash: 3674907563cbac20118c1cb5b9500704
+    md5: 3d4ead03551d1473980ce9a60e207ad5

@@ -1,0 +1,8 @@
+format: yamanifest
+version: 1.0
+---
+README:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/README
+  hashes:
+    binhash: e5cf2e79b84fb9bf18d4d7ab5fe90f6c
+    md5: 8293ebfe0759d6a21b7fa78cbe6089a6

@@ -1,0 +1,13 @@
+format: yamanifest
+version: 1.0
+---
+NCAR-LULCC.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/regridded/NCAR-LULCC.nc
+  hashes:
+    binhash: 1dcbca0db223e9b03ca6abce6a9b365c
+    md5: 5f32f798157c94dcd153a1d3363427de
+regridded_lai.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/regridded/regridded_lai.nc
+  hashes:
+    binhash: ac5824e0b6cc7e8ace9370c13a7a5736
+    md5: 16ef43837a83b61bb480a7e36defc74b

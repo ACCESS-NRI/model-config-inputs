@@ -1,0 +1,48 @@
+format: yamanifest
+version: 1.0
+---
+initial_conditions:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/initial_conditions
+  hashes:
+    binhash: 319f3000b8843dcee00228934eaa0469
+    md5: 22f00b01e83a7f8ac5cc881c3f34e0ae
+qrparm.hydtop:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.hydtop
+  hashes:
+    binhash: dd9bb0901bd30d5b6540e39160e2f60a
+    md5: 079ffa4d6c9a81f6fa1b808a90a23248
+qrparm.hydtop.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.hydtop.nc
+  hashes:
+    binhash: 97fa937a65eb92504d228ae7455346bf
+    md5: c65b17bfb56c17108116d0ea8cd1d867
+qrparm.soil:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.soil
+  hashes:
+    binhash: c41327f856448add4822dbddbedaf880
+    md5: 7130743b1d72b3a8365521770ee7b6c1
+qrparm.soil.dust:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.soil.dust
+  hashes:
+    binhash: aa487fe8fcb068fe2d966205663dc579
+    md5: 98764c7a94adfc4558d8c502c8cfb4cf
+qrparm.soil.dust.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.soil.dust.nc
+  hashes:
+    binhash: 0826897d26addc1a7ab73409c37d6865
+    md5: 2b8335fdd61da8629a682ce3407e9529
+qrparm.soil.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.soil.nc
+  hashes:
+    binhash: 7dab4058c72cc908a35a42f3342e76f8
+    md5: 11e4b91bc057de5d98699c591731b239
+qrparm.soil_roughness:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.soil_roughness
+  hashes:
+    binhash: a2178ad857d708ab82aff831cea45811
+    md5: 619ef419e2cf81ca556d526c716de271
+qrparm.soil_roughness.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/soil/qrparm.soil_roughness.nc
+  hashes:
+    binhash: e70f89977fe08e97c2d713672573dd79
+    md5: f61530c4d8d4a051bc5756665ee729e7

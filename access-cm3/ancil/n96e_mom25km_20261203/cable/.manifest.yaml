@@ -1,0 +1,8 @@
+format: yamanifest
+version: 1.0
+---
+gridinfo.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/cable/gridinfo.nc
+  hashes:
+    binhash: de50ae3f0d3aa0397c25529adc3be604
+    md5: 360b0144c819db78ac6a3353cc1c8c8f

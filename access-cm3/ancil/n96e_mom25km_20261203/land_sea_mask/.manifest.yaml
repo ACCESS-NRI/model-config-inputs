@@ -1,0 +1,33 @@
+format: yamanifest
+version: 1.0
+---
+qrparm.landfrac:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/land_sea_mask/qrparm.landfrac
+  hashes:
+    binhash: 78268c5d5ff56a161e45e7f1ff8e0fbb
+    md5: b8722448f4224d91daf521094c1f8915
+qrparm.landfrac.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/land_sea_mask/qrparm.landfrac.nc
+  hashes:
+    binhash: 60c4fb91ecd0baf479f8a71547c72299
+    md5: 465dcc9e1e97798c3ece3472d248ceb6
+qrparm.mask:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/land_sea_mask/qrparm.mask
+  hashes:
+    binhash: c1c16aa78a8bad23215aca0fbe46eabe
+    md5: 698bd34b2fe9f82c55837e08995169c9
+qrparm.mask.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/land_sea_mask/qrparm.mask.nc
+  hashes:
+    binhash: c5761956c0c02dde05cb0628302d2919
+    md5: 0681689aaf478c496af837310a2ab729
+qrparm.mask_sea:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/land_sea_mask/qrparm.mask_sea
+  hashes:
+    binhash: fb7eb25d2bdd20664d98624bccf2916e
+    md5: 17bb6d802a929efa58cb2f3d5c0f5ddb
+qrparm.mask_sea.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/land_sea_mask/qrparm.mask_sea.nc
+  hashes:
+    binhash: 1c9be02ac5a02e6acd17aa22cc84ba69
+    md5: 4abf1fed793b58c03f2f498dad0d7b69

@@ -1,0 +1,23 @@
+format: yamanifest
+version: 1.0
+---
+qrclim.rivstor:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/rivers/qrclim.rivstor
+  hashes:
+    binhash: e065675ddd1ab93408e3da09b734283e
+    md5: bb6b18fdc1cc92a01bcafd094a4a9ec6
+qrclim.rivstor.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/rivers/qrclim.rivstor.nc
+  hashes:
+    binhash: 188d3c46b2a72e9ed0eac3075de96cda
+    md5: a6ecdeede7938d04c1ca95020980467e
+qrparm.rivseq:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/rivers/qrparm.rivseq
+  hashes:
+    binhash: 339e9e4e0e918d7670282feadafa4fa4
+    md5: f2248d6920fb37bce48e742fde3b399e
+qrparm.rivseq.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/rivers/qrparm.rivseq.nc
+  hashes:
+    binhash: 5aa40cca109e43d3a8ef6ec7aaa0fa5a
+    md5: 712df66c3aa9c66e9a5ff43e7b4fefda

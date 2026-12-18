@@ -1,0 +1,43 @@
+format: yamanifest
+version: 1.0
+---
+qrparm.ash:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.ash
+  hashes:
+    binhash: 0b8643394a871091dd979e79b0d26b9b
+    md5: 91975ee18ec36842ee1e41b6141478f9
+qrparm.ash.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.ash.nc
+  hashes:
+    binhash: b0fc27c1461d083fd2651dd1dc76057f
+    md5: 082616971ff0a78ebcf2e7f7e591a824
+qrparm.orog_mean:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.orog_mean
+  hashes:
+    binhash: 1902e261392a9540458d4afac1dad735
+    md5: 2d816ab7a48dd912c22cbce2636bce54
+qrparm.orog_mean.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.orog_mean.nc
+  hashes:
+    binhash: 20f24a5684d5de8100699278b995e391
+    md5: 7e03fe38dd7dd0b1641de5a070a8ae06
+qrparm.orog_radiation_parameters:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.orog_radiation_parameters
+  hashes:
+    binhash: 3923b6ef96eadf3d69ba755fbf8ed9b1
+    md5: d3fa30dda8304790f8fe93c6336b67e1
+qrparm.orog_radiation_parameters.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.orog_radiation_parameters.nc
+  hashes:
+    binhash: a55e767cb439f9c70cf61087c0d6dd1f
+    md5: a0d51e549609c563b7941e813ab18b20
+qrparm.orog_wavedrag:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.orog_wavedrag
+  hashes:
+    binhash: 8b503cc101402bc716e510da5265f531
+    md5: 47f313bbbfcc9a8ea6d134c77c9809e8
+qrparm.orog_wavedrag.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/orography/qrparm.orog_wavedrag.nc
+  hashes:
+    binhash: 0e3c40dbf103ce208938ac6bd188beda
+    md5: 902f3d16778c6f780afc5bbd4d2c3154

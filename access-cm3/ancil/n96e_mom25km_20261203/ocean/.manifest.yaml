@@ -1,0 +1,33 @@
+format: yamanifest
+version: 1.0
+---
+qrclim.sea:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ocean/qrclim.sea
+  hashes:
+    binhash: 55ffe31899c2c00a51c46ac828d56be1
+    md5: 3f5e28f832288778a18e91d38743fe4c
+qrclim.sea.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ocean/qrclim.sea.nc
+  hashes:
+    binhash: 63a3b0f59d31fc87c76843360edd1a7b
+    md5: 1acf25e77f1cf8861370a2e2fa697554
+qrclim.seaice:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ocean/qrclim.seaice
+  hashes:
+    binhash: 0c547e081135c56826c352e70ade02b2
+    md5: 9e1a0473f2e82d494eb815fef22d7958
+qrclim.seaice.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ocean/qrclim.seaice.nc
+  hashes:
+    binhash: cf0980577c8c657f1d1d917e447690cb
+    md5: e2185f10d31647a98918919be7820181
+qrclim.sst:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ocean/qrclim.sst
+  hashes:
+    binhash: 878c7b4507568b7ee59017d0cb7923ed
+    md5: 96eaf74dd1c4253aa44a69f39fcf20d0
+qrclim.sst.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-cm3/ancil/n96e_mom25km_20261203/ocean/qrclim.sst.nc
+  hashes:
+    binhash: b46be81dc13bdf6ec7539cd018456d0b
+    md5: 3c4993740970632e5021454fb4f49476
